@@ -1,0 +1,39 @@
+# VM persistent storage & shared host folders
+*-storage/
+storage/
+shared/
+
+# VM disk images & OS installers
+*.iso
+*.img
+*.qcow2
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.dmg
+*.raw
+*.bin
+*.rom
+*.fd
+
+# Docker Compose local overrides & environment secrets
+.env
+.env.*
+!.env.example
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

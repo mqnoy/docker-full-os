@@ -1,0 +1,23 @@
+services:
+  windows7:
+    image: dockurr/windows
+    container_name: windows7
+    environment:
+      VERSION: "7u"
+      RAM_SIZE: "4G"
+      CPU_CORES: "4"
+      DISK_SIZE: "64G"
+    devices:
+      - /dev/kvm
+      - /dev/net/tun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - "127.0.0.1:8006:8006"
+      - "127.0.0.1:3389:3389/tcp"
+      - "127.0.0.1:3389:3389/udp"
+    volumes:
+      - ./win7-storage:/storage
+      - ./shared:/shared
+    restart: unless-stopped
+    stop_grace_period: 2m
